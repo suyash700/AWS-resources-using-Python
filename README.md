@@ -65,11 +65,19 @@ s3.create_bucket(
 print("S3 Bucket Created Successfully")
 ```
 
+<img width="1507" height="938" alt="Screenshot 2026-03-01 194404" src="https://github.com/user-attachments/assets/16bb5381-f7d1-4f43-a339-8cdede1c7f36" />
+
+
 Run:
 
 ```bash
 python s3.py
 ```
+
+## Verify
+
+<img width="1913" height="914" alt="Screenshot 2026-03-01 194325" src="https://github.com/user-attachments/assets/cbd71b70-e446-4df6-8143-32ee004b481f" />
+
 
 ---
 
@@ -85,11 +93,17 @@ iam.create_user(UserName='sdk-user')
 print("IAM User Created Successfully")
 ```
 
+<img width="1596" height="942" alt="Screenshot 2026-03-01 194432" src="https://github.com/user-attachments/assets/fe1d14d8-8d17-4bb6-a8c5-d8dfdb7d7511" />
+
 Run:
 
 ```bash
 python iam.py
 ```
+
+## Verify
+
+<img width="1919" height="925" alt="Screenshot 2026-03-01 194505" src="https://github.com/user-attachments/assets/86b56323-6483-430f-9c07-f18c06ad4b2c" />
 
 ---
 
@@ -105,11 +119,19 @@ response = ec2.create_vpc(CidrBlock='10.0.0.0/16')
 print("VPC Created:", response['Vpc']['VpcId'])
 ```
 
+<img width="1618" height="943" alt="Screenshot 2026-03-01 194606" src="https://github.com/user-attachments/assets/3680d292-451b-4fe5-a9a0-25c7cc285f64" />
+
+
 Run:
 
 ```bash
 python vpc.py
 ```
+
+## Verify
+
+<img width="1919" height="907" alt="Screenshot 2026-03-01 194657" src="https://github.com/user-attachments/assets/d73c1ea9-6df4-4cd8-8397-b8144e1d4f3a" />
+
 
 ---
 
@@ -135,30 +157,22 @@ instance = ec2.create_instances(
 print("Instance Created:", instance[0].id)
 ```
 
+<img width="1840" height="920" alt="Screenshot 2026-03-01 200001" src="https://github.com/user-attachments/assets/f733d9d7-3313-4126-95e6-acc97ef05c25" />
+
+
 Run:
 
 ```bash
 python ec2.py
 ```
 
----
+## Verify
 
-# 🔐 SSH Into EC2 (Optional)
-
-If using Git Bash:
-
-```bash
-chmod 400 your-key.pem
-ssh -i your-key.pem ec2-user@your-public-ip
-```
-
-For Ubuntu AMI:
-
-```bash
-ssh -i your-key.pem ubuntu@your-public-ip
-```
+<img width="1911" height="908" alt="Screenshot 2026-03-01 200016" src="https://github.com/user-attachments/assets/26f7569b-43ed-4484-bbde-3d8bfc7427f3" />
 
 ---
+
+
 
 # 📸 Screenshots Required
 
@@ -187,3 +201,5 @@ Delete:
 # ✅ Output
 
 All AWS resources were successfully created using Python boto3 SDK.
+
+## Author: Suyash Dahitule
